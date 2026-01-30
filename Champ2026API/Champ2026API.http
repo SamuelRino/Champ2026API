@@ -1,0 +1,6 @@
+@Champ2026API_HostAddress = http://localhost:5254
+
+GET {{Champ2026API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
